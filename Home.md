@@ -15,34 +15,36 @@
 
 ### 1. 有用——不用从零设计工作台
 
-空间模板、提示词模板与治理方法开箱可改：巡视提名、每日简报、批注沉淀都有现成骨架。你要做的不是发明结构，而是把模板换成自己的空间名、来源范围与习惯。决策有「有事起奏一键批」，信息有「热门前20」收敛，通知有「静默成功」降噪——每一块都对应一个真实痛点。
+空间模板、提示词模板与治理方法开箱可改：巡视提名、批注沉淀都有现成骨架。你要做的不是发明结构，而是把模板换成自己的空间名、来源范围与习惯。决策有「有事起奏一键批」，回复有「二选否定权」，联动有「多空间同步」——每一块都对应一个真实痛点。
 
-### 2. 好玩——工作台也可以是海滩
+### 2. 好玩——互动、回复、联动都是游戏
 
-Muse空间沙滩皮肤把严肃的工作台变成海滩：季节模式让界面随四季呼吸，椰子更新让小步迭代像捡椰子一样轻，贝壳、花朵等视觉语言让每次打开空间都像去海边散步。好玩不是装饰，而是让人愿意每天回来用的理由。
+Muse空间沙滩皮肤把严肃的工作台变成海滩：批奏折像当皇帝，二选像投票，椰子更新像捡椰子，多空间联动像潮汐涨落。好玩不是装饰，而是让人愿意每天回来用的理由。
 
 ### 3. 有价值——个人免费，越用越像你
 
-个人免费使用，模板仓一键复制到自己账号。二选否定权、批注即资产等机制会把你的偏好一点点沉淀下来，系统越用越懂你；商业使用再走授权，边界清楚。
+个人免费使用，模板仓一键复制到自己账号。二选否定权、扇贝批注等机制会把你的偏好一点点沉淀下来，系统越用越懂你；商业使用再走授权，边界清楚。
 
 ## 截图墙（应用商店式预览）
 
+> 排序：互动、回复、联动等创意玩法在前，每日系列后置。图示为脱敏模拟数据，版式与细节尽量还原真实空间。
+
 | 预览 | 卖点 |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/court.svg" width="260"> | **有事起奏一键批**——待决事项呈成奏折，一键批复，不翻长对话。 |
-| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/seasonal.svg" width="260"> | **季节模式**——皮肤随四季切换，工作台也有呼吸感。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/vote.svg" width="260"> | **二选否定权**——只给两个选项，且你永远能说都不要。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/silent.svg" width="260"> | **静默成功**——做对了不打扰，只在需要拍板时出声。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/coconut.svg" width="260"> | **椰子更新**——小步快跑的更新像椰子掉落，随手拾取。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/daily.svg" width="260"> | **每日系列**——固定小栏目，用仪式感养习惯。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/hot20.svg" width="260"> | **热门前20**——信息过载时，先看收敛好的前 20。 |
+| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/court.svg" width="260"> | **有事起奏一键批（互动）**——待决事项呈成奏折，一键批复，不翻长对话。 |
+| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/vote.svg" width="260"> | **二选否定权（回复）**——只给两个选项，且你永远能说都不要。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/sync.svg" width="260"> | **多空间同步（联动）**——一套玩法，多处空间潮汐式联动。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/coconut.svg" width="260"> | **椰子更新（互动）**——小步更新像椰子掉落，转着圈随手拾取。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/gate.svg" width="260"> | **薅羊毛门禁**——优惠先核验真伪门槛，薅得明白。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/shell.svg" width="260"> | **贝壳收藏**——好内容像贝壳一样捡回来、分类收藏。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/flower.svg" width="260"> | **花朵点缀**——小确幸式的视觉反馈，让空间有温度。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/growth.svg" width="260"> | **成长轨迹**——批注与偏好沉淀成资产，看见自己变强。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/sync.svg" width="260"> | **多空间同步**——一套玩法，多处空间一致体验。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/hot20.svg" width="260"> | **热门前20**——信息过载时，先看收敛好的前 20。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/seasonal.svg" width="260"> | **季节模式**——皮肤随四季切换，工作台也有呼吸感。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/silent.svg" width="260"> | **静默成功**——做对了不打扰，只在需要拍板时出声。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/shell.svg" width="260"> | **贝壳收藏 / 扇贝批注**——好内容像贝壳捡回来，批注沉淀成资产。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/flower.svg" width="260"> | **鲜花脚印**——小确幸式反馈与计数，让空间有温度。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/growth.svg" width="260"> | **成长轨迹**——偏好沉淀成资产，看见自己变强。 |
+| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/daily.svg" width="260"> | **每日系列（后置）**——固定小栏目，用仪式感养习惯。 |
 
-机制详解见 [[玩法机制]]。
+机制与微交互细节详解见 [[玩法机制]]。
 
 ## 用法三步（展开版）
 
@@ -56,7 +58,7 @@ Muse空间沙滩皮肤把严肃的工作台变成海滩：季节模式让界面�
 
 ### 第三步：试点
 
-先选 **一个** 空间试点，跑顺了（决策顺、通知静、每日栏目能坚持）再推广到其他空间。试点期记录卡点，写成批注——批注即资产，下次提示词就更准。
+先选 **一个** 空间试点，跑顺了（互动顺、回复轻、联动稳）再推广到其他空间。试点期记录卡点，写成扇贝批注——批注即资产，下次提示词就更准。
 
 ## 赞助档位
 
