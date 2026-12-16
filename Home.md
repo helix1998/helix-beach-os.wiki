@@ -11,7 +11,7 @@
 | 授权 | 个人免费使用；商业使用需授权（见 [[常见问题]]） |
 | 形态 | 模板仓（Template repository）+ Wiki + 项目网页 |
 
-## 卖点：有用、好玩、有价值
+## 价值：有用、好玩、有价值
 
 ### 1. 有用——不用从零设计工作台
 
@@ -41,17 +41,17 @@ Muse空间沙滩皮肤把严肃的工作台变成海滩：批奏折像当皇帝�
 
 > 排序：互动、回复、联动等创意玩法在前，每日系列后置。图示为脱敏模拟数据，版式与细节尽量还原真实空间。
 
-| 预览 | 卖点 |
+| 预览 | 价值 |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/court.jpg" width="260"> | **有事起奏一键批（互动）**——待决事项呈成奏折，一键批复，不翻长对话。 |
 | <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/vote.jpg" width="260"> | **二选否定权（回复）**——只给两个选项，且你永远能说都不要。 |
 | <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/sync.jpg" width="260"> | **多空间同步（联动）**——一套玩法，多处空间潮汐式联动。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/coconut.jpg" width="260"> | **椰子更新（互动）**——小步更新像椰子掉落，转着圈随手拾取。 |
+| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/coconut.jpg" width="260"> | **椰子更新（互动）**——小步更新像椰子掉落，转着圈随手拾取。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/gate.jpg" width="260"> | **薅羊毛门禁**——优惠先核验真伪门槛，薅得明白。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/hot20.jpg" width="260"> | **热门前20**——信息过载时，先看收敛好的前 20。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/seasonal.jpg" width="260"> | **季节模式**——皮肤随四季切换，工作台也有呼吸感。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/silent.jpg" width="260"> | **静默成功**——做对了不打扰，只在需要拍板时出声。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/shell.jpg" width="260"> | **贝壳收藏 / 扇贝批注**——好内容像贝壳捡回来，批注沉淀成资产。 |
+| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/shell.jpg" width="260"> | **贝壳收藏 / 扇贝批注**——好内容像贝壳捡回来，批注沉淀成资产。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/flower.jpg" width="260"> | **鲜花脚印**——小确幸式反馈与计数，让空间有温度。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/growth.jpg" width="260"> | **成长轨迹**——偏好沉淀成资产，看见自己变强。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/daily.jpg" width="260"> | **每日系列（后置）**——固定小栏目，用仪式感养习惯。 |
