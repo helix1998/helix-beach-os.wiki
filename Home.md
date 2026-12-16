@@ -25,6 +25,18 @@ Muse空间沙滩皮肤把严肃的工作台变成海滩：批奏折像当皇帝�
 
 个人免费使用，模板仓一键复制到自己账号。二选否定权、扇贝批注等机制会把你的偏好一点点沉淀下来，系统越用越懂你；商业使用再走授权，边界清楚。
 
+### 4. 舒适不焦虑——用 AI 是舒适感
+
+统一的沙滩休闲风格贯穿每个空间：海蓝与沙色的配色、圆润的卡片、留白充足的版式，打开工作台先松一口气。用 AI 不该是被通知追赶、被信息流淹没的焦虑感，而是像坐在沙滩椅上喝椰子水——事情在推进，心态是松弛的。静默成功、折叠明细、按钮灰化这些克制设计，都是为了让舒适感落到每一次点击里。
+
+### 5. 每周 7 天轮换虚拟人物——天天有新鲜感
+
+虚拟人物按周轮换：周一到周日，形象、穿搭与场景各不相同——周一草帽花衬衫在露台起奏，周中换上潜水装备去巡视，周末则是沙滩派对装束。人物不是静态头像，而是陪你过一周的伙伴：星期几一眼可辨，工作节奏也随人物场景自然切换，每天打开空间都有一点小期待。
+
+### 6. 回复带风格——互动细节满满
+
+回复不是冷冰冰的系统消息，而是带沙滩风格的互动：奏折请批、二选投票、椰子转动、扇贝批注、鲜花脚印计数、撤销小字、角标提醒……每一次回复都有角色感、有反馈、有回响。你批一笔，它有回音；你否一项，它记住边界。细节满满，才让人愿意长期互动下去。
+
 ## 截图墙（应用商店式预览）
 
 > 排序：互动、回复、联动等创意玩法在前，每日系列后置。图示为脱敏模拟数据，版式与细节尽量还原真实空间。
@@ -33,7 +45,7 @@ Muse空间沙滩皮肤把严肃的工作台变成海滩：批奏折像当皇帝�
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/court.jpg" width="260"> | **有事起奏一键批（互动）**——待决事项呈成奏折，一键批复，不翻长对话。 |
 | <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/vote.jpg" width="260"> | **二选否定权（回复）**——只给两个选项，且你永远能说都不要。 |
-| <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/sync.jpg" width="260"> | **多空间同步（联动）**——一套玩法，多处空间潮汐式联动。 |
+| <img src="https://raw.githubusercontent.com/helix1998/helix-beach-os/main/assets/screenshots/sync.jpg" width="260"> | **多空间同步（联动）**——一套玩法，多处空间潮汐式联动。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/coconut.jpg" width="260"> | **椰子更新（互动）**——小步更新像椰子掉落，转着圈随手拾取。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/gate.jpg" width="260"> | **薅羊毛门禁**——优惠先核验真伪门槛，薅得明白。 |
 | <img src="https://raw.githubusercontent.com/helix-beach-os/main/assets/screenshots/hot20.jpg" width="260"> | **热门前20**——信息过载时，先看收敛好的前 20。 |
